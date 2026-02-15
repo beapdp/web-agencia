@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #3b82f6; /* Azul Eléctrico vibrante */
+  --color-brand-dark: #1d4ed8; 
+  --color-dark: #020617; /* Negro casi total */
+}
+
+:root {
+  --foreground: #f8fafc;
+  --background: #020617;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+  /* Fondo con textura de malla sutil */
+  background-image: 
+    radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+/* Animación de luces de fondo */
+@keyframes float {
+  0% { transform: translate(0, 0); }
+  50% { transform: translate(10%, 10%); }
+  100% { transform: translate(0, 0); }
+}
+
+.animate-float {
+  animation: float 20s ease-in-out infinite;
+}
